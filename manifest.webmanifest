@@ -1,0 +1,18 @@
+{
+ "name": "工安巡檢回報",
+ "short_name": "工安回報",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#ffd000",
+ "theme_color": "#ffd000",
+ "lang": "zh-Hant",
+ "icons": [
+  {
+   "src": "icon.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
