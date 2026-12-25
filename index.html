@@ -150,7 +150,7 @@ const LV=['高','中','低'],RN={ok:'合格',ng:'不合格',na:'不適用'},RN2=
 let idb;const rq=q=>new Promise((r,j)=>{q.onsuccess=()=>r(q.result);q.onerror=()=>j(q.error)});
 const openDb=()=>new Promise((r,j)=>{const q=indexedDB.open('gongan-huibao',1);q.onupgradeneeded=()=>{q.result.createObjectStore('recs',{keyPath:'id'});q.result.createObjectStore('meta')};q.onsuccess=()=>{idb=q.result;r()};q.onerror=()=>j(q.error)});
 const tx=(n,f)=>new Promise((r,j)=>{const t=idb.transaction(n,'readwrite');f(t.objectStore(n));t.oncomplete=()=>r();t.onerror=t.onabort=()=>j(t.error)});
-let recs=[],works=null,V={p:'home'},cur=null,out=null,offline=false,noSW=!('serviceWorker'in navigator),tm=0,undo=null,dead=false;
+let newVer=false,recs=[],works=null,V={p:'home'},cur=null,out=null,offline=false,noSW=!('serviceWorker'in navigator),tm=0,undo=null,dead=false;
 const keep=()=>{if(!cur)return Promise.resolve();cur.at=Date.now();cur.sent=0;const c=cur;return tx('recs',s=>s.put(c)).catch(()=>toast('手機空間不足，照片沒有存下來。請先把舊的寄出並刪除'))};
 let kt=0,dt=false;const later=()=>{dt=true;clearTimeout(kt);kt=setTimeout(()=>{dt=false;keep()},350)},settle=async()=>{clearTimeout(kt);if(dt){dt=false;await keep()}};
 function toast(m,u){clearTimeout(tm);undo=u||null;const e=$('toast');e.hidden=false;e.innerHTML=`<span>${esc(m)}</span>${u?'<button data-a="undo">復原</button>':''}`;tm=setTimeout(()=>e.hidden=true,u?8000:4500)}
@@ -238,7 +238,7 @@ async function shrink(f){const u=URL.createObjectURL(f),i=new Image;i.src=u;try{
 const slot=p=>{const[a,i]=p.split('.');return a==='extra'?cur.extra[+i]:cur.ngf[key(items(cur)[+i])]};
 const re=()=>{V.y=scrollY;V.chk=$('chk')?.open;draw();later()};
 const A={
- home:async()=>{if(V.p==='edit')await settle();V={p:'home'};draw()},hidetip:()=>{LS.set('hidetip','1');draw()},
+ home:async()=>{if(V.p==='edit')await settle();V={p:'home'};if(newVer&&navigator.onLine)return location.reload();draw()},hidetip:()=>{LS.set('hidetip','1');draw()},
  new:()=>{if(!LS.get('me').trim()){$('me').focus();return toast('先填你的姓名')}$('toast').hidden=true;const l=recs[0]&&recs[0].date===ymd()?recs[0]:null;cur={id:uid(),date:ymd(),time:hm(),w:'',no:'',name:'',area:l?.area||'',vendor:l?.vendor||'',types:[],items:null,risks:[],done:false,res:{},ngf:{},extra:[],note:'',sent:0,at:Date.now()};recs.unshift(cur);V={p:'edit'};draw();keep()},
  wopen:async d=>{$('toast').hidden=true;const w=works.list.find(x=>x.w===d.w&&x.d===d.d);if(!LS.get('me').trim()){$('me').focus();return toast('先填你的姓名')}let r=recOf(w);if(!r){r={id:uid(),date:w.d,time:'',w:w.w,no:w.no,name:w.nm,area:w.area,vendor:w.vendor,types:w.ty,iso:w.iso||[],desc:w.desc||'',to:w.to||'',items:w.items||null,risks:w.risks||[],done:false,res:{},ngf:{},extra:[],note:'',sent:0,at:Date.now()};recs.unshift(r)}cur=r;V={p:'edit'};draw();keep()},cplink:async()=>{try{await navigator.clipboard.writeText(location.href);toast('已複製，請貼到 Safari')}catch{toast('請用畫面上的 Safari 圖示開啟')}},
  edit:d=>{cur=recs.find(r=>r.id===d.id);V={p:'edit',chk:ansN(cur)>0};draw()},
@@ -266,7 +266,7 @@ document.addEventListener('change',async e=>{const t=e.target;if(t.id==='wf'&&t.
   else if(t.dataset.up){const s=slot(t.dataset.up),L=[...t.files];if(!L.length)return;t.parentElement.firstChild.textContent='處理中…';for(const f of L)try{s.photos.push(await shrink(f))}catch{toast('這張照片讀不了')}re()}});
 addEventListener('online',net);addEventListener('offline',net);addEventListener('pagehide',()=>{if(cur&&V.p==='edit')settle()});document.addEventListener('visibilitychange',()=>{if(document.hidden&&cur&&V.p==='edit')settle()});
 (async()=>{try{await openDb();recs=(await rq(idb.transaction('recs').objectStore('recs').getAll())).sort((a,b)=>(b.date+b.time).localeCompare(a.date+a.time));works=await rq(idb.transaction('meta').objectStore('meta').get('works'))||null}catch(e){console.warn(e);dead=true}if(works&&!works.list?.every(w=>w.d))works=null;draw();await fromHash();navigator.storage?.persist?.().catch(()=>{});
-  if('serviceWorker'in navigator)try{await navigator.serviceWorker.register('sw.js');await navigator.serviceWorker.ready;offline=true;net();if(V.p==='home'&&!document.activeElement?.matches('input'))draw()}catch(e){console.warn(e);$('net').textContent='這裡不能離線使用'}else net()})();
+  if('serviceWorker'in navigator)try{const had=!!navigator.serviceWorker.controller;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!had||newVer)return;newVer=true;if(V.p==='home'&&!document.activeElement?.matches('input'))location.reload()});const rg=await navigator.serviceWorker.register('sw.js',{updateViaCache:'none'});rg.update().catch(()=>{});await navigator.serviceWorker.ready;offline=true;net();if(V.p==='home'&&!document.activeElement?.matches('input'))draw()}catch(e){console.warn(e);$('net').textContent='這裡不能離線使用'}else net()})();
 }
 </script>
 </body>
