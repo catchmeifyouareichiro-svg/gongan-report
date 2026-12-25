@@ -7,39 +7,45 @@
 <meta name="robots" content="noindex,nofollow">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob: data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; connect-src 'self' blob: data:; form-action 'none'; base-uri 'none'">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="工安回報"><meta name="theme-color" content="#ffd000">
+<meta name="apple-mobile-web-app-title" content="工安回報"><meta name="theme-color" content="#f7d977" media="(prefers-color-scheme:light)"><meta name="theme-color" content="#1a1812" media="(prefers-color-scheme:dark)">
 <link rel="apple-touch-icon" href="icon.png"><link rel="icon" href="icon.png"><link rel="manifest" href="manifest.webmanifest">
 <style>
-:root{color-scheme:light dark;--y:#ffd000;--k:#141310;--bg:light-dark(#fff,#151411);--ink:light-dark(#141310,#f4f1e8);--mute:light-dark(#5d5a52,#b3aea1);--fill:light-dark(#f3f2ee,#24221d);--line:light-dark(#d9d6cd,#3b382f);--red:light-dark(#c8102e,#ff6b75);--redf:#c8102e;--redt:light-dark(#fde8ea,#40191d);--grn:light-dark(#0b6b3a,#6fd39b);--grnt:light-dark(#dcf2e3,#143324)}
+:root{color-scheme:light dark;--y:#ffc800;--k:#17181c;--bg:light-dark(#fcfcfd,#171a20);--back:light-dark(#e9ebee,#0c0e12);--ink:light-dark(#17181c,#f3f4f6);--mute:light-dark(#4f545d,#adb3bd);--glass:light-dark(rgba(255,255,255,.6),rgba(38,43,52,.55));--glass2:light-dark(rgba(255,255,255,.86),rgba(52,58,69,.72));--fill:light-dark(rgba(23,24,28,.055),rgba(255,255,255,.08));--line:light-dark(rgba(23,24,28,.13),rgba(255,255,255,.15));--edge:light-dark(rgba(255,255,255,.95),rgba(255,255,255,.14));--sh:0 1px 2px light-dark(rgba(20,24,32,.06),rgba(0,0,0,.3)),0 10px 28px light-dark(rgba(20,24,32,.09),rgba(0,0,0,.35));--red:light-dark(#c01030,#ff7a86);--redf:#c8102e;--redt:light-dark(rgba(200,16,46,.1),rgba(255,107,117,.17));--grn:light-dark(#0a6136,#74d8a1);--grnt:light-dark(rgba(16,148,82,.14),rgba(70,200,130,.16))}
 *{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
-html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 -apple-system,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;padding-bottom:calc(96px + env(safe-area-inset-bottom));overflow-x:clip}
-h1,h2,h3,p{margin:0}h1{font-size:22px;font-weight:800;line-height:1.2}h2{font-size:20px;font-weight:800}h3{font-size:17px;font-weight:700}
-button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;-webkit-tap-highlight-color:transparent}:focus-visible{outline:3px solid #0a4fa3;outline-offset:2px}
-header{background:var(--y);color:var(--k);padding:calc(14px + env(safe-area-inset-top)) 16px 14px;display:flex;justify-content:space-between;gap:12px;align-items:center}
-header small{display:block;font-size:14px;font-weight:600}.tape{height:12px;background:repeating-linear-gradient(-45deg,#141310 0 14px,#ffd000 14px 28px)}
-main{max-width:640px;margin:0 auto;padding:18px 16px;display:grid;gap:16px}
-.b{border:2px solid var(--ink);background:var(--bg);color:var(--ink);min-height:48px;padding:0 16px;border-radius:8px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap}
-.b.p{background:var(--ink);color:var(--bg)}.b.y{background:var(--y);color:var(--k);border-color:var(--k)}.b.r{border-color:var(--red);color:var(--red)}.b.big{min-height:60px;font-size:19px;width:100%}.b:disabled{opacity:.45}.b.x{border-color:transparent;background:var(--fill)}
-label{display:block;font-size:15px;font-weight:600;color:var(--mute)}label.b{color:var(--ink);font-size:17px}label.b.y{color:var(--k)}
-input,select,textarea{display:block;width:100%;min-height:48px;font-size:17px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);padding:10px 12px;margin-top:4px;font-weight:400}textarea{min-height:92px;resize:vertical}
+html{-webkit-text-size-adjust:100%;background:var(--back)}body{margin:0;color:var(--ink);font:17px/1.5 -apple-system,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;padding-bottom:calc(112px + env(safe-area-inset-bottom));overflow-x:clip;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(90vw 60vw at 0 -6%,light-dark(rgba(255,200,0,.66),rgba(255,190,0,.28)),transparent 72%),radial-gradient(90vw 80vw at 110% 24%,light-dark(rgba(108,152,196,.48),rgba(70,110,160,.36)),transparent 72%),radial-gradient(90vw 70vw at 20% 108%,light-dark(rgba(238,140,96,.32),rgba(160,80,60,.24)),transparent 72%),var(--back)}
+h1,h2,h3,p{margin:0}h1{font-size:23px;font-weight:800;line-height:1.2;letter-spacing:-.01em}h2{font-size:20px;font-weight:700}h3{font-size:17px;font-weight:700}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;-webkit-tap-highlight-color:transparent}:focus-visible{outline:3px solid light-dark(#0a4fa3,#8bbcff);outline-offset:2px}
+header{padding:calc(16px + env(safe-area-inset-top)) 18px 6px;display:flex;justify-content:space-between;gap:12px;align-items:center;max-width:640px;margin:0 auto}
+header small{display:block;font-size:14px;color:var(--mute)}
+main{max-width:640px;margin:0 auto;padding:12px 16px;display:grid;gap:16px}
+.b{border:1px solid var(--line);background:var(--glass2);color:var(--ink);min-height:48px;padding:0 17px;border-radius:16px;font-weight:600;display:inline-flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap;box-shadow:inset 0 1px 0 var(--edge)}
+.b.p{background:var(--ink);color:var(--bg);border-color:transparent}.b.y{background:var(--y);color:var(--k);border-color:transparent;box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 8px 20px rgba(220,165,0,.3)}.b.r{color:var(--red)}.b.big{min-height:58px;font-size:18px;width:100%;border-radius:20px}.b:disabled{opacity:.45}.b.x{border-color:transparent;background:var(--fill);box-shadow:none}.b:active{transform:scale(.98)}
+label{display:block;font-size:15px;font-weight:500;color:var(--mute)}label.b{color:var(--ink);font-size:17px}label.b.y{color:var(--k)}
+input,select,textarea{display:block;width:100%;min-height:50px;font-size:17px;border:1px solid var(--line);border-radius:16px;background:var(--glass2);color:var(--ink);padding:11px 14px;margin-top:5px;font-weight:400}textarea{min-height:92px;resize:vertical}
 .g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.w2{grid-column:1/-1}.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.sp{justify-content:space-between}.mut{color:var(--mute);font-size:15px}
-.seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:6px;margin-top:4px}.seg button{min-height:48px;border:2px solid var(--line);border-radius:8px;background:var(--bg);font-weight:700}
-.seg .on{background:var(--ink);border-color:var(--ink);color:var(--bg)}.seg .hi,.seg .ng{background:var(--redf);border-color:var(--redf);color:#fff}.seg .ok{background:var(--grn);border-color:var(--grn);color:var(--bg)}.seg .na{background:var(--mute);border-color:var(--mute);color:var(--bg)}
-.chip{border:1.5px solid var(--line);background:var(--bg);border-radius:24px;min-height:44px;padding:0 14px;font-weight:600;font-size:16px}.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.card{border:2px solid var(--line);border-radius:10px;padding:14px;display:grid;gap:12px}.card.ng{border-color:var(--red)}
-.rec{width:100%;text-align:left;background:var(--bg);color:inherit;border:2px solid var(--line);border-radius:10px;padding:12px 14px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px}.rec b{font-weight:700}.rec small{grid-column:1/-1;color:var(--mute);font-size:15px}
-.tag{font-size:14px;font-weight:700;border-radius:5px;padding:1px 8px;background:var(--fill);align-self:start;white-space:nowrap}.tag.red{background:var(--redt);color:var(--red)}.tag.grn{background:var(--grnt);color:var(--grn)}
-.msg{background:var(--fill);border-radius:10px;padding:14px;display:grid;gap:10px}.msg.ok{background:var(--grnt)}.msg ol{margin:0;padding-left:1.3em;display:grid;gap:4px}
-.ph{display:flex;flex-wrap:wrap;gap:8px}.ph figure{margin:0;position:relative}.ph img{width:92px;height:92px;object-fit:cover;border-radius:8px;display:block}.ph button{position:absolute;top:2px;right:2px;width:34px;height:34px;border:0;border-radius:50%;background:#141310;color:#fff;font-size:19px;line-height:1}
-.foot{position:fixed;inset:auto 0 0 0;background:var(--bg);border-top:2px solid var(--ink);padding:12px 16px calc(12px + env(safe-area-inset-bottom));display:flex;gap:10px;z-index:5}.foot .b{flex:1;min-height:52px}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:6px;margin-top:5px}.seg button{min-height:50px;border:1px solid var(--line);border-radius:16px;background:var(--glass2);font-weight:600}
+.seg .on{background:var(--ink);border-color:transparent;color:var(--bg)}.seg .hi,.seg .ng{background:var(--redf);border-color:transparent;color:#fff}.seg .ok{background:var(--grn);border-color:transparent;color:var(--bg)}.seg .na{background:var(--mute);border-color:transparent;color:var(--bg)}
+.chip{border:1px solid var(--line);background:var(--glass2);border-radius:24px;min-height:44px;padding:0 15px;font-weight:500;font-size:16px}.chip.on{background:var(--ink);color:var(--bg);border-color:transparent}
+.card,.msg,.rec{background:var(--glass);border:1px solid var(--edge);box-shadow:var(--sh);border-radius:22px}
+.card{padding:16px;display:grid;gap:12px}.card.ng{border-color:light-dark(rgba(200,16,46,.4),rgba(255,107,117,.5))}
+.rec{width:100%;text-align:left;color:inherit;padding:14px 16px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 10px}.rec b{font-weight:700}.rec small{grid-column:1/-1;color:var(--mute);font-size:15px}
+.tag{font-size:14px;font-weight:600;border-radius:10px;padding:2px 9px;background:var(--fill);align-self:start;white-space:nowrap}.tag.red{background:var(--redt);color:var(--red)}.tag.grn{background:var(--grnt);color:var(--grn)}.tag.sol{background:var(--redf);color:#fff}.tag.yel{background:var(--y);color:var(--k)}
+.msg{padding:16px;display:grid;gap:10px}.msg.ok{background:var(--grnt)}.msg ol{margin:0;padding-left:1.3em;display:grid;gap:4px}
+.ph{display:flex;flex-wrap:wrap;gap:8px}.ph figure{margin:0;position:relative}.ph img{width:92px;height:92px;object-fit:cover;border-radius:16px;display:block}.ph button{position:absolute;top:2px;right:2px;width:34px;height:34px;border:0;border-radius:50%;background:rgba(23,24,28,.84);color:#fff;font-size:19px;line-height:1}
+.foot{position:fixed;inset:auto 10px max(10px,env(safe-area-inset-bottom)) 10px;max-width:620px;margin-inline:auto;background:light-dark(rgba(255,255,255,.7),rgba(30,34,41,.72));border:1px solid var(--edge);box-shadow:var(--sh);border-radius:26px;padding:8px;display:flex;gap:8px;z-index:5;-webkit-backdrop-filter:blur(26px) saturate(180%);backdrop-filter:blur(26px) saturate(180%)}.foot .b{flex:1;min-height:52px;border-radius:19px}
 .it{border-top:1px solid var(--line);padding:12px 0}.it small{color:var(--mute)}.ck{display:flex;gap:10px;align-items:center;color:var(--ink);font-size:17px;min-height:44px}.ck input{width:24px;height:24px;min-height:0;margin:0;accent-color:var(--redf);flex:none}
-summary{font-weight:700;min-height:44px;display:flex;align-items:center;cursor:pointer}summary::before{content:"＋";margin-right:8px}details[open]>summary::before{content:"－"}
-#toast{position:fixed;left:16px;right:16px;bottom:calc(92px + env(safe-area-inset-bottom));z-index:9;background:#141310;color:#fff;border-radius:8px;padding:12px 16px;display:flex;justify-content:space-between;gap:12px;align-items:center;border:1px solid #6b675c}#toast button{border:0;background:none;color:var(--y);font-weight:700;min-height:36px;white-space:nowrap}
+.ctl{margin:0;padding-left:1.15em;display:grid;gap:5px}.ctl small{color:var(--mute);font-size:14px}.stopc{color:var(--red);font-size:16px}
+.bar2{height:8px;border-radius:8px;background:var(--fill);overflow:hidden}.bar2 i{display:block;height:100%;background:linear-gradient(90deg,#ffd84a,#f5b400);border-radius:8px}
+summary{font-weight:600;min-height:44px;display:flex;align-items:center;cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}summary::before{content:"＋";margin-right:8px}details[open]>summary::before{content:"－"}
+#toast{position:fixed;left:16px;right:16px;max-width:608px;margin-inline:auto;bottom:calc(100px + env(safe-area-inset-bottom));z-index:9;background:rgba(23,24,28,.93);color:#fff;border-radius:18px;padding:12px 18px;display:flex;justify-content:space-between;gap:12px;align-items:center;border:1px solid rgba(255,255,255,.16)}#toast button{border:0;background:none;color:#ffd84a;font-weight:700;min-height:36px;white-space:nowrap}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){:root{--glass:var(--bg)}.foot{background:var(--bg)}}
+@media (prefers-reduced-transparency:reduce){:root{--glass:var(--bg);--glass2:var(--bg)}.foot{background:var(--bg);-webkit-backdrop-filter:none;backdrop-filter:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
-<header><div><h1>工安巡檢回報</h1><small id="net"></small></div><button class="b" id="back" data-a="home" style="background:none;border-color:#141310;color:#141310" hidden>回清單</button></header>
-<div class="tape"></div>
+<header><div><h1>工安巡檢回報</h1><small id="net"></small></div><button class="b" id="back" data-a="home" hidden>回清單</button></header>
 <main id="m"></main>
 <div class="foot" id="f" hidden></div>
 <div id="toast" role="status" hidden></div>
@@ -91,55 +97,100 @@ https://github.com/nodeca/pako/blob/main/LICENSE
 <script>
 'use strict';
 {
+const G='設施規則 §';
 const DEF=[{"n":"通用","items":[{"t":"作業許可證已核准並張貼於現場","b":""},{"t":"施工前危害告知、工具箱會議已完成並簽名","b":""},{"t":"施工人員與入廠名冊相符，已完成入廠教育訓練","b":""},{"t":"承攬商現場負責人在場","b":""},{"t":"人員正確配戴安全帽並扣好頤帶","b":"設施規則 §238"},{"t":"通道、地面保持暢通，無絆倒、滑倒危害","b":"設施規則 §21"},{"t":"電動機具經漏電斷路器供電，電線無破損","b":"設施規則 §243"},{"t":"作業區圍籬與警示標示完整","b":""},{"t":"滅火器就定位、壓力正常且在有效期內","b":""},{"t":"物料堆放穩固，未堵住逃生通道、消防設備與配電盤","b":""},{"t":"鄰近生產區已做防塵、防水隔離，不影響機台運轉","b":""},{"t":"廢棄物當日清理並依規定分類","b":""},{"t":"屬列管高風險作業者，已完成風險評估並留存紀錄（116/1/1 起施行）","b":"設施規則 §21-3"}]},{"n":"動火","items":[{"t":"配管、儲槽內危險物已清除並確認安全","b":"設施規則 §173"},{"t":"周圍 11 公尺內可燃物已移除或以防火毯遮蔽","b":"NFPA 51B"},{"t":"監火員全程在場，收工後依規定時間續看","b":"NFPA 51B"},{"t":"氣體鋼瓶直立固定、遠離火源，軟管接頭無洩漏","b":"設施規則 §190"},{"t":"未以氧氣作為通風換氣","b":"設施規則 §174"},{"t":"火警偵測隔離已申請，收工後復歸","b":""}]},{"n":"高架","items":[{"t":"高度 2 公尺以上已設工作台；設置困難時張掛安全網或使用安全帶","b":"設施規則 §225"},{"t":"開口與邊緣設有護欄或護蓋","b":"設施規則 §224"},{"t":"人員使用安全帶並鉤掛於可靠錨錠或安全母索","b":"設施規則 §281"},{"t":"高差超過 1.5 公尺設有安全上下設備","b":"設施規則 §228"},{"t":"合梯堅固、角度與防滑符合規定，繫材扣牢","b":"設施規則 §230"},{"t":"移動梯寬度足夠並有防滑、防轉動措施","b":"設施規則 §229"},{"t":"工具材料有防墜措施，下方已管制","b":"設施規則 §238"}]},{"n":"局限空間","items":[{"t":"已確認危害並訂定危害防止計畫","b":"設施規則 §29-1"},{"t":"入口已公告注意事項","b":"設施規則 §29-2"},{"t":"無關人員禁止進入，非作業時上鎖或阻隔","b":"設施規則 §29-3"},{"t":"作業前已測定氧氣與危害物濃度，作業中連續確認","b":"設施規則 §29-4"},{"t":"通風換氣設備持續有效運轉","b":"設施規則 §29-5"},{"t":"進入許可已簽署，進出人員有登記","b":"設施規則 §29-6"},{"t":"救援設備就位，必要時配戴安全帶","b":"設施規則 §29-7"},{"t":"監視人員在入口全程監視","b":""}]},{"n":"吊掛","items":[{"t":"指派專人指揮，統一運轉信號","b":"設施規則 §88"},{"t":"標示最高負荷且未超載","b":"設施規則 §89"},{"t":"吊鉤有防止吊物脫落裝置","b":"設施規則 §90"},{"t":"過捲預防裝置功能正常","b":"設施規則 §91"},{"t":"吊掛物未通過人員上方，吊掛範圍已淨空","b":"設施規則 §92"},{"t":"鋼索、吊帶無斷絲、變形或扭結","b":"設施規則 §99"}]},{"n":"電氣","items":[{"t":"停電作業已上鎖掛牌，並完成驗電、放電與接地","b":"設施規則 §254"},{"t":"電動機具接用漏電斷路器","b":"設施規則 §243"},{"t":"帶電部分有絕緣被覆或護圍","b":""},{"t":"臨時配線架高或加護套，未泡水、未輾壓","b":""},{"t":"人員使用絕緣防護具","b":""}]},{"n":"化學品","items":[{"t":"安全資料表與容器標示齊全","b":""},{"t":"高壓氣體容器標明品名並妥善固定","b":"設施規則 §106"},{"t":"輸送腐蝕性物質時使用防護具","b":"設施規則 §289"},{"t":"緊急沖淋、洗眼設備可用且無阻擋","b":""},{"t":"洩漏處理物資就位","b":""}]},{"n":"管線拆修","items":[{"t":"管線內容物已確認，並完成排空、洩壓、置換","b":""},{"t":"上下游閥件已上鎖掛牌","b":""},{"t":"拆管位置經雙方現場確認並標示","b":""},{"t":"配管內危險物已清除並確認安全後才動火","b":"設施規則 §173"},{"t":"人員使用對應等級防護具","b":""}]},{"n":"施工架","items":[{"t":"施工架經檢點合格並掛牌","b":""},{"t":"護欄高 90 公分以上，中欄杆與腳趾板齊全","b":"營造標準 §20"},{"t":"工作台滿鋪、固定，無翹動","b":""},{"t":"施工架與結構物妥實連接","b":""},{"t":"設有安全上下設備","b":"設施規則 §228"},{"t":"未擅自拆除構件","b":""}]},{"n":"開挖","items":[{"t":"地下管線已套圖並試挖確認","b":""},{"t":"擋土支撐依計畫設置並每日檢點","b":""},{"t":"開挖邊緣未堆置土方與重物","b":""},{"t":"開挖邊緣設有護欄與警示","b":"設施規則 §224"},{"t":"設有安全上下設備","b":"設施規則 §228"}]},{"n":"機台設備","items":[{"t":"機台已停止運轉、上鎖並掛牌，防止誤啟動","b":"設施規則 §57"},{"t":"危害防止計畫已訂定並讓作業人員知悉","b":"設施規則 §57"},{"t":"轉軸、齒輪、皮帶等傳動部分護罩完整","b":"設施規則 §43"},{"t":"殘壓、殘電、殘液已釋放並確認","b":""},{"t":"試車與復機前，人員已清點並撤離","b":""}]},{"n":"車輛機具","items":[{"t":"作業半徑內禁止人員進入，有撞擊之虞處設引導人員","b":"設施規則 §116"},{"t":"停車時作業裝置放下、熄火並拉煞車","b":"設施規則 §116"},{"t":"一公噸以上堆高機由受過訓練的人員操作","b":"設施規則 §126"},{"t":"倒車或旋轉警報、前照燈功能正常","b":"設施規則 §119"},{"t":"行走路線與廠內人行通道有區隔","b":""}]},{"n":"系統隔離","items":[{"t":"隔離系統、範圍與時段已經主辦單位與廠務確認","b":""},{"t":"隔離期間替代措施已就位（加派巡視、滅火器）","b":""},{"t":"隔離點已掛牌，標示聯絡人與預計復歸時間","b":""},{"t":"收工後系統已復歸，並回報監控室","b":""}]}];
+/* ───────── 施工風險資料庫（通用內容；條號對過 115/6/30 修正版） ───────── */
+const RISK=[
+{id:'R01',loc:1,h:'墜落',t:'高處作業人員墜落',lv:'高',ty:['高架','施工架'],kw:['高架','高處','高空','屋頂','天花板','施工架','鷹架','合梯','爬梯','鋼構','登高','懸空'],c:[['設有工作台；設置困難時張掛安全網或使用安全帶',G+'225'],['開口與邊緣有護欄或護蓋',G+'224'],['安全帶鉤掛在可靠錨錠或安全母索',G+'281'],['高差超過 1.5 公尺有安全上下設備',G+'228']],stop:'沒有護欄，人員也沒有鉤掛安全帶'},
+{id:'R02',loc:1,h:'墜落',t:'踏穿屋頂、天花板或採光罩',lv:'高',ty:[],kw:['屋頂','採光罩','石綿瓦','鐵皮','浪板','天花板上','天花板內','雨遮'],c:[['設有安全通道、格柵或安全網',G+'227'],['指定主管在場監督',G+'227'],['易踏穿位置已標示並圍起','']],stop:'踩踏面承載力沒有確認'},
+{id:'R03',h:'物體飛落',t:'工具或材料掉落，打到下方人員',lv:'中',ty:['高架','吊掛','施工架'],kw:['高架','高處','高空','屋頂','吊掛','吊裝','吊運','施工架','鷹架','天花板'],c:[['工具有防墜繩，材料固定不放在邊緣',''],['下方已管制，人員戴安全帽',G+'238']],stop:'下方有人通行又沒有管制'},
+{id:'R04',h:'火災爆炸',t:'動火引燃周圍可燃物',lv:'高',ty:['動火'],kw:['動火','焊接','銲接','焊','銲','熔接','熔斷','氣切','切割','砂輪','研磨','噴燈','烘烤','熱熔','火花'],c:[['11 公尺內可燃物已移除或以防火毯遮蔽','NFPA 51B'],['監火員全程在場，滅火器在手邊','NFPA 51B'],['鋼瓶直立固定，軟管接頭無洩漏',G+'190'],['孔洞與下方樓層已封堵，火花不會掉落','']],stop:'監火員不在場，或附近可燃物沒有清除'},
+{id:'R05',h:'火災爆炸',t:'管線或槽體殘留可燃物，遇火爆炸',lv:'高',ty:[],kw:['管線','管路','拆管','切管','舊管','既有管','槽','桶','塔','閥','容器'],need:['R04'],c:[['管槽內危險物已清除並確認安全',G+'173'],['未以氧氣作為通風換氣',G+'174'],['動火前量測可燃性氣體濃度','']],stop:'沒有清管紀錄或可燃性氣體測值'},
+{id:'R06',h:'火災爆炸',t:'溶劑或塗料蒸氣被點燃',lv:'高',ty:[],kw:['油漆','塗裝','塗佈','溶劑','IPA','異丙醇','丙酮','EPOXY','環氧','稀釋劑','甲苯','松香水','防水施作','防水塗','PU','接著劑','膠合'],c:[['通風換氣足夠，已去除靜電',G+'188'],['周圍沒有動火、火花或未防爆電器',''],['容器隨時加蓋，現場只放當日用量','']],stop:'聞到明顯溶劑味且通風不足'},
+{id:'R07',h:'缺氧中毒',t:'局限空間缺氧或中毒',lv:'高',ty:['局限空間'],kw:['局限','侷限','入槽','槽內','清槽','沉澱槽','儲槽','人孔','水塔','集水井','廢水池','筏基','管溝','坑內','下水道','清淤'],c:[['已訂定危害防止計畫',G+'29-1'],['進入前量測氧氣與危害物濃度，作業中連續確認',G+'29-4'],['通風換氣設備持續運轉',G+'29-5'],['進入許可已簽署，進出人員有登記',G+'29-6'],['監視人員與救援設備在入口就位',G+'29-7']],stop:'沒有測值、通風中斷，或入口沒有監視人員'},
+{id:'R08',h:'感電',t:'碰觸帶電部位或誤送電',lv:'高',ty:['電氣'],kw:['配電','電盤','盤體','盤內','送電','停電','活線','迴路','變電','UPS','匯流排','拉線','結線','高壓電','電纜','接線'],c:[['已停電、上鎖掛牌，並完成驗電與接地',G+'254'],['鄰近帶電部位有絕緣護圍',''],['人員使用絕緣防護具','']],stop:'沒有驗電，或上鎖掛牌的人不在現場'},
+{id:'R09',h:'感電',t:'臨時用電或潮濕環境漏電',lv:'中',ty:[],kw:['臨時電','延長線','潮濕','積水','抽水','洗孔','清洗','沖洗','水刀','手持電動','焊機','電焊'],c:[['電動機具接漏電斷路器',G+'243'],['電線無破損、架高、沒有泡水','']],stop:'電線破皮或泡在水裡'},
+{id:'R10',h:'吊掛',t:'吊掛物墜落或吊車翻覆',lv:'高',ty:['吊掛'],kw:['吊掛','吊運','吊裝','吊車','起重機','天車','捲揚','吊升','吊籃'],c:[['專人指揮，信號統一',G+'88'],['沒有超過額定荷重',G+'89'],['吊鉤有防脫裝置，鋼索吊帶無損傷',G+'90、99'],['吊掛物不經過人員上方',G+'92'],['地面承載力足夠，外伸撐座完全伸出','']],stop:'荷重不明、吊掛範圍有人，或風雨過大'},
+{id:'R11',h:'夾捲',t:'機台誤啟動，人員被夾捲',lv:'高',ty:['機台設備'],kw:['機台','馬達','泵浦','幫浦','輸送帶','風車','風機','壓縮機','空壓機','皮帶','傳動','轉軸','保養','維修','機械手臂'],c:[['已停機、上鎖並掛牌，防止誤啟動',G+'57'],['轉動部位護罩完整',G+'43'],['殘餘能量已釋放並試啟動確認','']],stop:'能源沒有上鎖，或護罩拆除後仍在運轉'},
+{id:'R12',h:'能量釋放',t:'管線殘壓、殘液噴出',lv:'高',ty:['管線拆修'],kw:['拆管','切管','管線','管路','閥件','換閥','法蘭','試壓','氣密','蒸汽','蒸氣','高壓氣','水管'],c:[['管線內容物已確認，並排空、洩壓',''],['上下游閥件上鎖掛牌',''],['拆管位置經雙方現場確認並標示','']],stop:'內容物不明，或洩壓沒有確認'},
+{id:'R13',h:'化學接觸',t:'化學品噴濺或吸入',lv:'高',ty:['化學品'],kw:['化學','酸','鹼','氨水','顯影液','藥劑','加藥','廢液','藥液','洩漏','雙氧水','次氯酸'],c:[['安全資料表與容器標示齊全',''],['使用對應的面罩、手套與防護衣',G+'289'],['沖淋與洗眼設備可用，沒有被擋住',''],['洩漏處理物資在現場','']],stop:'內容物不明，或沖淋設備不能用'},
+{id:'R14',h:'化學接觸',t:'氫氟酸或 TMAH 接觸皮膚，可能致命',lv:'高',ty:[],kw:['HF','氫氟酸','TMAH','氫氧化四甲基銨','BOE'],c:[['全身式化學防護具，兩人以上作業',''],['氫氟酸作業備有葡萄糖酸鈣軟膏',''],['沖淋設備就在旁邊，緊急送醫流程已確認','']],stop:'單人作業，或急救物資沒有到位'},
+{id:'R15',h:'特殊氣體',t:'特殊氣體洩漏、中毒或自燃',lv:'高',ty:[],kw:['特氣','特殊氣體','矽烷','SiH4','PH3','AsH3','NF3','Cl2','氯氣','氫氣','H2','氣瓶櫃','VMB','VMP'],c:[['已完成吹淨置換，並有測漏紀錄',''],['氣體偵測器運作中，警報與停供連動正常',''],['呼吸防護具到位，撤離路線已告知','']],stop:'偵測器異常，或吹淨紀錄沒有確認'},
+{id:'R16',h:'缺氧中毒',t:'惰性氣體外洩造成窒息',lv:'高',ty:[],kw:['氮氣','液氮','N2','氬氣','二氧化碳','CO2','乾冰','氣體滅火'],c:[['作業區持續量測氧氣濃度',''],['通風良好，排放口接到室外','']],stop:'氧氣濃度低於 18%'},
+{id:'R17',h:'倒塌崩塌',t:'施工架倒塌或組拆時失穩',lv:'高',ty:['施工架'],kw:['施工架','鷹架','搭架','拆架','移動式架'],c:[['經檢點合格並掛牌，未擅自拆除構件',''],['與結構物妥實連接，工作台滿鋪',''],['護欄高 90 公分以上，中欄杆與腳趾板齊全','營造標準 §20']],stop:'沒有檢點牌，或繫牆桿被拆除'},
+{id:'R18',h:'倒塌崩塌',t:'開挖崩塌或挖損地下管線',lv:'高',ty:['開挖'],kw:['開挖','挖掘','打樁','擋土','基礎施工','管溝'],c:[['地下管線已套圖並試挖確認',''],['擋土支撐每日檢點',''],['邊緣沒有堆土，並設護欄與警示',G+'224']],stop:'挖到不明管線，或擋土出現變形、滲水'},
+{id:'R19',h:'倒塌崩塌',t:'拆除物或牆體傾倒',lv:'高',ty:[],kw:['拆除','打除','敲除','拆牆','隔間牆','牆體'],c:[['拆除順序由上而下，未拆部分有支撐',''],['拆除範圍圍起，無關人員不得進入',''],['牆內與板內的水電氣已切斷','']],stop:'結構或管線狀況不明'},
+{id:'R20',h:'挖損管線',t:'鑽孔打到管線、電線或鋼筋',lv:'中',ty:[],kw:['鑽孔','洗孔','打鑿','植筋','安卡','膨脹螺絲','穿牆','穿樓板'],c:[['鑽孔位置已掃描或套圖確認',''],['下方樓層已淨空並派人看守','']],stop:'沒有掃描結果'},
+{id:'R21',h:'車輛碰撞',t:'堆高機或車輛撞到人員',lv:'高',ty:['車輛機具'],kw:['堆高機','叉車','貨車','卡車','板車','車輛','高空車','高空工作車','卸貨','山貓','怪手'],c:[['作業半徑內禁止人員進入，並設引導人員',G+'116'],['堆高機由受過訓練的人員操作',G+'126'],['倒車警報與前照燈正常',G+'119']],stop:'人車混行又沒有引導人員'},
+{id:'R22',h:'系統失效',t:'消防或監測系統隔離期間失去保護',lv:'高',ty:[],kw:['火警隔離','灑水隔離','偵煙','撒水頭','灑水頭','消防管','消防停用','極早期'],iso:/火警|灑水|消防|偵/,c:[['隔離範圍與時段已經廠務確認並掛牌',''],['隔離期間加派巡視，備妥滅火器',''],['收工後復歸，並回報監控室','']],stop:'沒有替代措施就隔離'},
+{id:'R23',loc:1,h:'影響生產',t:'粉塵、震動或漏水影響生產機台',lv:'中',ty:[],kw:['無塵室','FAB','潔淨室','生產區','打鑿','洗孔','研磨','粉塵','機房'],c:[['防塵、防水隔離完成，吸塵器同步運轉',''],['主辦單位已通知鄰近機台負責人','']],stop:'隔離破損，粉塵或水流向機台'},
+{id:'R24',h:'職業病',t:'粉塵、噪音或異味長時間暴露',lv:'低',ty:[],kw:['打磨','研磨','噴砂','打鑿','切割','噪音','粉塵','保溫棉','岩棉'],c:[['使用口罩、耳塞與護目鏡',''],['局部排氣或濕式作業','']],stop:''},
+{id:'R25',h:'職業病',t:'石綿暴露',lv:'高',ty:[],kw:['石綿'],c:[['拆除前已完成石綿調查',''],['隔離負壓與專用防護具，廢棄物雙層密封','']],stop:'材質疑似石綿但沒有檢測'},
+{id:'R26',h:'輻射',t:'放射線或雷射傷害',lv:'高',ty:[],kw:['放射','X光','X-ray','RT檢測','非破壞檢測','雷射'],c:[['管制區已劃設，無關人員離開',''],['由合格人員操作並配戴劑量計','']],stop:'管制區內還有人'},
+{id:'R27',h:'異常無人發現',t:'夜間或單獨作業，出事無人發現',lv:'中',ty:[],kw:['夜間','單獨','單人','加班','假日','凌晨','大夜'],night:1,c:[['兩人以上作業，定時回報',''],['照明足夠，緊急聯絡人已告知','']],stop:'單獨進行高風險作業'},
+{id:'R28',loc:1,h:'熱危害',t:'戶外高溫作業熱傷害',lv:'中',ty:[],kw:['戶外','室外','屋頂','露天','鍋爐','開挖'],mon:[5,10],c:[['有遮陽、飲水與輪替休息',''],['新進人員安排熱適應','']],stop:'出現頭暈、噁心或意識不清'}
+].map(r=>({...r,c:r.c.map(([t,b])=>({t,b}))}));
+/* 同一天、同一區域的工項互相影響 */
+const XRISK=[
+{id:'X1',h:'交叉作業',t:'動火與易燃物作業在同一區',lv:'高',c:[['兩項作業錯開時間，或以防火區隔分開',''],['動火前量測可燃性氣體濃度','']],stop:'溶劑、氣體作業還沒結束就動火'},
+{id:'X2',h:'交叉作業',t:'上方作業時，下方有其他人施工',lv:'高',c:[['上下錯開施工，或設防護網與警戒區',G+'238'],['兩家承攬商已互相告知作業時段','']],stop:'吊掛或高處作業正下方有人'},
+{id:'X3',h:'交叉作業',t:'局限空間內或旁邊有動火、溶劑作業',lv:'高',c:[['停止旁邊的動火與溶劑作業，或確實隔離',''],['提高氣體量測頻率，通風口遠離污染源','']],stop:'氧氣、可燃性氣體或有害氣體測值異常'},
+{id:'X4',h:'交叉作業',t:'消防系統隔離時動火',lv:'高',c:[['隔離範圍縮到最小，動火結束立即復歸',''],['加派監火人員，並延長收工後看火時間','']],stop:'火警或灑水隔離又沒有監火員'}
+].map(r=>({...r,c:r.c.map(([t,b])=>({t,b}))}));
+
+const LIB=new Map([...RISK,...XRISK].map(r=>[r.id,r]));
 const $=i=>document.getElementById(i),p2=n=>String(n).padStart(2,'0'),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const ymd=(d=new Date)=>d.getFullYear()+'-'+p2(d.getMonth()+1)+'-'+p2(d.getDate()),hm=()=>{const d=new Date;return p2(d.getHours())+':'+p2(d.getMinutes())},okd=s=>/^\d{4}-\d\d-\d\d$/.test(s||'');
 const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7),uniq=a=>[...new Set(a.filter(Boolean))],md=s=>okd(s)?+s.slice(5,7)+'/'+ +s.slice(8):'';
 const LS={get(k){try{return localStorage.getItem('gahb.'+k)||''}catch{return''}},set(k,v){try{localStorage.setItem('gahb.'+k,v)}catch{}}};
-const LV=['高','中','低'],RN={ok:'合格',ng:'不合格',na:'不適用'};
+const LV=['高','中','低'],RN={ok:'合格',ng:'不合格',na:'不適用'},RN2={ok:'已控制',ng:'未控制',na:'現場沒有'},RKC='風險：';
 
 /* 手機內儲存 */
 let idb;const rq=q=>new Promise((r,j)=>{q.onsuccess=()=>r(q.result);q.onerror=()=>j(q.error)});
 const openDb=()=>new Promise((r,j)=>{const q=indexedDB.open('gongan-huibao',1);q.onupgradeneeded=()=>{q.result.createObjectStore('recs',{keyPath:'id'});q.result.createObjectStore('meta')};q.onsuccess=()=>{idb=q.result;r()};q.onerror=()=>j(q.error)});
 const tx=(n,f)=>new Promise((r,j)=>{const t=idb.transaction(n,'readwrite');f(t.objectStore(n));t.oncomplete=()=>r();t.onerror=t.onabort=()=>j(t.error)});
-let recs=[],works=null,V={p:'home'},cur=null,out=null,offline=false,tm=0,undo=null,dead=false;
+let recs=[],works=null,V={p:'home'},cur=null,out=null,offline=false,noSW=!('serviceWorker'in navigator),tm=0,undo=null,dead=false;
 const keep=()=>{if(!cur)return Promise.resolve();cur.at=Date.now();cur.sent=0;const c=cur;return tx('recs',s=>s.put(c)).catch(()=>toast('手機空間不足，照片沒有存下來。請先把舊的寄出並刪除'))};
-let kt=0;const later=()=>{clearTimeout(kt);kt=setTimeout(keep,350)};
+let kt=0,dt=false;const later=()=>{dt=true;clearTimeout(kt);kt=setTimeout(()=>{dt=false;keep()},350)},settle=async()=>{clearTimeout(kt);if(dt){dt=false;await keep()}};
 function toast(m,u){clearTimeout(tm);undo=u||null;const e=$('toast');e.hidden=false;e.innerHTML=`<span>${esc(m)}</span>${u?'<button data-a="undo">復原</button>':''}`;tm=setTimeout(()=>e.hidden=true,u?8000:4500)}
 
 /* 內容 */
-const items=r=>r.items||DEF.filter(c=>c.n==='通用'||r.types.includes(c.n)).flatMap(c=>c.items.map(i=>({c:c.n,t:i.t,b:i.b})));
+const risks=r=>(r.risks||[]).map(k=>({c:RKC+k.h,t:k.t,b:uniq((k.c||[]).map(c=>c.b)).join('、'),k}));
+const items=r=>[...risks(r),...(r.items||DEF.filter(c=>c.n==='通用'||r.types.includes(c.n)||(c.n==='系統隔離'&&(r.iso||[]).length)).flatMap(c=>c.items.map(i=>({c:c.n,t:i.t,b:i.b}))))];
 const key=x=>x.c+'|'+x.t,form=()=>({id:uid(),desc:'',sev:'中',owner:'',stop:false,photos:[]});
-const ngN=r=>r.extra.length+items(r).filter(x=>r.res[key(x)]==='ng').length,ansN=r=>items(r).filter(x=>r.res[key(x)]).length;
+const ngN=r=>r.extra.length+items(r).filter(x=>r.res[key(x)]==='ng').length,ansN=r=>items(r).filter(x=>!x.k&&r.res[key(x)]).length,leftN=r=>risks(r).filter(x=>!r.res[key(x)]).length,recOf=w=>recs.find(r=>r.w===w.w&&r.date===w.d);
 const standalone=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone===true,ios=/iPhone|iPad|iPod/.test(navigator.userAgent);
-function net(){$('net').textContent=dead?'這個瀏覽器不讓網頁存資料':offline?(navigator.onLine?'可離線使用':'離線中，照常填寫'):'準備離線功能中…'}
+function net(){$('net').textContent=dead?'這個瀏覽器不讓網頁存資料':noSW?'不能離線使用':offline?(navigator.onLine?'可離線使用':'離線中，照常填寫'):'準備離線功能中…'}
 function draw(){net();$('back').hidden=V.p==='home';({home,edit,send})[V.p]();window.scrollTo(0,V.y||0);V.y=0;
   const L=(i,a)=>$(i).innerHTML=uniq(a).slice(0,60).map(x=>`<option value="${esc(x)}">`).join('');L('dl-area',recs.map(r=>r.area));L('dl-vendor',recs.map(r=>r.vendor));L('dl-name',recs.map(r=>r.name))}
-function home(){cur=null;const un=recs.filter(r=>!r.sent),old=recs.filter(r=>r.sent),me=LS.get('me');
-  const rec=r=>`<button class="rec" data-a="edit" data-id="${esc(r.id)}"><b>${esc(r.name||r.area||'未填工項')}</b><span class="tag ${ngN(r)?'red':'grn'}">${ngN(r)?'缺失 '+ngN(r):'沒有缺失'}</span><small>${esc([md(r.date)+' '+r.time,r.area,r.vendor].filter(Boolean).join('｜'))}</small></button>`;
+function home(){cur=null;const un=recs.filter(r=>!r.sent&&r.done!==false),wip=recs.filter(r=>r.done===false),old=recs.filter(r=>r.sent&&r.done!==false),me=LS.get('me'),W=(works?.list||[]).slice().sort((a,b)=>a.d.localeCompare(b.d));
+  const rec=r=>`<button class="rec" data-a="edit" data-id="${esc(r.id)}"><b>${esc(r.name||r.area||'未填工項')}</b><span class="tag ${r.done===false?'yel':ngN(r)?'red':'grn'}">${r.done===false?'填寫中':ngN(r)?'缺失 '+ngN(r):'沒有缺失'}</span><small>${esc([md(r.date)+' '+r.time,r.area,r.vendor].filter(Boolean).join('｜'))}</small></button>`;
+  const wk=w=>{const r=recOf(w),hi=(w.risks||[]).filter(k=>k.l==='高').length,st=!r?['','未核對']:r.done===false?['yel',`還有 ${leftN(r)} 項`]:r.sent?['grn','已寄出']:ngN(r)?['red','缺失 '+ngN(r)]:['grn','核對完成'];return`<button class="rec" data-a="wopen" data-w="${esc(w.w)}" data-d="${esc(w.d)}"><b>${esc(w.nm)}</b><span class="tag ${st[0]}">${st[1]}</span><small>${esc([w.area,w.vendor].filter(Boolean).join('｜'))}</small><small>${hi?`<span style="color:var(--red);font-weight:600">高風險 ${hi} 項</span>，`:''}共 ${(w.risks||[]).length} 項風險要核對</small></button>`};
+  const dn=W.filter(w=>{const r=recOf(w);return r&&r.done!==false}).length,days=uniq(W.map(w=>w.d));
   $('m').innerHTML=`${dead?'<div class="msg"><b>這個瀏覽器不能存資料</b><p>請用 Safari 的一般視窗開啟，不要用私密瀏覽。</p></div>':''}
-  ${!standalone()&&!LS.get('hidetip')?`<div class="msg"><h3>先加到主畫面，現場沒網路也能開</h3><ol>${ios?'<li>用 Safari 開啟，按下方「分享」圖示。</li><li>選「加入主畫面」。</li>':'<li>開啟瀏覽器選單，選「加到主畫面」或「安裝」。</li>'}<li>從主畫面開啟一次，等上方出現「可離線使用」。</li></ol><button class="b x" data-a="hidetip" style="justify-self:start">知道了</button></div>`:''}
+  ${noSW?`<div class="msg"><h3>這樣開啟不能離線使用</h3><p>你可能是從信箱 App 裡面直接開的。請按畫面上的 Safari 圖示改用 Safari 開啟，或複製連結貼到 Safari。</p><button class="b" data-a="cplink" style="justify-self:start">複製連結</button></div>`:''}
+  ${W.length?`<div class="msg"><h2>${me?esc(me)+'，':''}${dn===W.length?'工項都核對完了':`還有 ${W.length-dn} 個工項要核對`}</h2><div class="bar2"><i style="width:${dn/W.length*100}%"></i></div><p class="mut">${offline?'已存在這支手機，現場沒有網路時，再點一次信裡的連結就能開。':'正在準備離線功能，請先不要關閉。'}</p></div>${days.map(d=>`<div style="display:grid;gap:10px"><h3>${esc(md(d))} 的工項</h3>${W.filter(w=>w.d===d).map(wk).join('')}</div>`).join('')}`:`<div class="msg"><h3>等主管寄工項給你</h3><p class="mut">點信裡的連結，這裡就會出現你的工項和要核對的風險。也可以直接回報現場看到的缺失。</p></div>`}
   <label>你的姓名<input id="me" value="${esc(me)}" autocomplete="name" placeholder="會寫在巡檢紀錄上"></label>
-  <button class="b y big" data-a="new">新增巡檢回報</button>
-  ${works?`<div class="msg"><div class="row sp"><b>主管給的工項：${esc(md(works.date))}，${works.list.length} 項</b><button class="b x" data-a="wclear">清除</button></div></div>`:''}
-  <div style="display:grid;gap:10px"><h2>還沒寄出 ${un.length}</h2>${un.map(rec).join('')||'<p class="mut">填好的回報會出現在這裡。資料只存在這支手機，寄出前請不要刪除。</p>'}</div>
+  <button class="b ${W.length?'':'y '}big" data-a="new">${W.length?'回報其他地點的缺失':'新增巡檢回報'}</button>
+  ${wip.length||un.length?`<div style="display:grid;gap:10px"><h2>還沒寄出 ${un.length+wip.length}</h2>${[...wip,...un].map(rec).join('')}</div>`:''}
   ${old.length?`<details><summary>已寄出 ${old.length}</summary><div style="display:grid;gap:10px">${old.slice(0,60).map(rec).join('')}<button class="b r" data-a="purge">刪除全部已寄出的</button></div></details>`:''}
-  <details><summary>其他設定</summary><div style="display:grid;gap:14px"><label>寄給誰（提醒用）<input id="to" type="email" value="${esc(LS.get('to'))}" placeholder="name@example.com" autocomplete="off"></label><div><p class="mut" style="margin-bottom:8px">主管若寄了「離線巡檢表」Excel，先存到手機的「檔案」再載入，就能直接點選工項。</p><label class="b">載入工項<input type="file" id="wf" accept=".xlsx" hidden></label></div></div></details>`;
+  <details><summary>其他設定</summary><div style="display:grid;gap:14px"><label>寄回給誰<input id="to" type="email" value="${esc(LS.get('to'))}" placeholder="name@example.com" autocomplete="off"></label><label>貼上信裡的連結（加到主畫面的人用）<input id="paste" type="url" autocomplete="off" placeholder="https://…#t=…"></label><div><p class="mut" style="margin-bottom:8px">主管給的是 Excel「離線巡檢表」時，先存到手機的「檔案」再載入。</p><label class="b">載入工項<input type="file" id="wf" accept=".xlsx" hidden></label></div>${W.length?'<button class="b r" data-a="wclear" style="justify-self:start">清除收到的工項</button>':''}</div></details>`;
   $('f').hidden=!un.length;$('f').innerHTML=`<button class="b p" data-a="send">產生 Excel 寄出（${un.length} 筆）</button>`}
 const pics=(a,p)=>`<div class="ph">${a.map((x,i)=>`<figure><img src="${/^data:image\/jpeg;base64,[A-Za-z0-9+/=]+$/.test(x)?x:''}" alt="照片 ${i+1}"><button data-a="rmp" data-p="${esc(p)}" data-i="${i}" aria-label="移除照片">×</button></figure>`).join('')}</div><label class="b" style="justify-self:start">拍照或選照片<input type="file" accept="image/*" multiple hidden data-up="${esc(p)}"></label>`;
 const defect=(f,p,h)=>`<div class="card ng"><div class="row sp"><h3>${h}</h3>${p.startsWith('extra')?`<button class="b x" data-a="rmx" data-i="${p.split('.')[1]}">移除</button>`:''}</div>${pics(f.photos,p)}<label>看到什麼問題<textarea data-k="${esc(p)}.desc" placeholder="位置、數量、狀況">${esc(f.desc)}</textarea></label><div><label>風險</label><div class="seg">${LV.map(l=>`<button class="${f.sev===l?(l==='高'?'hi':'on'):''}" data-a="sev" data-p="${esc(p)}" data-l="${l}">${l}</button>`).join('')}</div></div><label>誰負責改善（可不填）<input data-k="${esc(p)}.owner" value="${esc(f.owner)}" autocomplete="off"></label><label class="ck"><input type="checkbox" data-k="${esc(p)}.stop"${f.stop?' checked':''}>要求立即停工</label></div>`;
 function edit(){const r=cur,L=items(r);
-  $('m').innerHTML=`${works?`<label>主管給的工項<select id="wsel"><option value="">自己填</option>${works.list.map((w,i)=>`<option value="${i}"${r.w&&r.w===w.w?' selected':''}>${esc(w.nm+(w.area?'（'+w.area+'）':''))}</option>`).join('')}</select></label>`:''}
-  <div class="g2"><label class="w2">工項或地點<input data-k="name" value="${esc(r.name)}" list="dl-name" placeholder="例：風管支架焊接" autocomplete="off"></label><label>區域<input data-k="area" value="${esc(r.area)}" list="dl-area" autocomplete="off"></label><label>承攬商<input data-k="vendor" value="${esc(r.vendor)}" list="dl-vendor" autocomplete="off"></label></div>
-  <h2>缺失 ${r.extra.length}</h2>${r.extra.map((f,i)=>defect(f,'extra.'+i,'缺失 '+(i+1))).join('')||'<p class="mut">沒看到問題就不用填，直接按「完成」，會記成沒有缺失。</p>'}
+  const K=risks(r),nk=K.length,lk=leftN(r);
+  $('m').innerHTML=`${r.w?`<div class="msg"><h2>${esc(r.name)}</h2><p class="mut">${esc([md(r.date),r.area,r.vendor,(r.types||[]).join('、')].filter(Boolean).join('｜'))}</p>${r.desc?`<p>${esc(r.desc)}</p>`:''}${(r.iso||[]).length?`<p>系統隔離：${esc(r.iso.join('、'))}</p>`:''}</div>`:`<div class="g2"><label class="w2">工項或地點<input data-k="name" value="${esc(r.name)}" list="dl-name" placeholder="例：風管支架焊接" autocomplete="off"></label><label>區域<input data-k="area" value="${esc(r.area)}" list="dl-area" autocomplete="off"></label><label>承攬商<input data-k="vendor" value="${esc(r.vendor)}" list="dl-vendor" autocomplete="off"></label></div>`}
+  ${nk?`<div class="row sp"><h2>施工風險核對</h2><span class="tag ${lk?'yel':'grn'}">${lk?`還有 ${lk} 項`:'都核對了'}</span></div>${K.map((x,i)=>{const v=r.res[key(x)],k=x.k;return`<div class="card" id="k-${i}"><div class="row"><span class="tag ${k.l==='高'?'sol':k.l==='中'?'yel':''}">${esc(k.l)}風險</span><span class="tag">${esc(k.h)}</span></div><h3>${esc(k.t)}</h3>${k.y?`<p class="mut">掃描依據：${esc(k.y)}</p>`:''}<ul class="ctl">${k.c.map(c=>`<li>${esc(c.t)}${c.b?` <small>${esc(c.b)}</small>`:''}</li>`).join('')}</ul>${k.s?`<p class="stopc"><b>要停工的情況：</b>${esc(k.s)}</p>`:''}<div class="seg">${['ok','ng','na'].map(z=>`<button class="${v===z?z:''}" data-a="res" data-i="${i}" data-r="${z}">${RN2[z]}</button>`).join('')}</div></div>${v==='ng'?defect(r.ngf[key(x)],'ngf.'+i,'未控制的狀況'):''}`}).join('')}`:''}
+  <h2>${nk?'其他發現':'缺失'} ${r.extra.length}</h2>${r.extra.map((f,i)=>defect(f,'extra.'+i,'缺失 '+(i+1))).join('')||`<p class="mut">${nk?'系統沒掃到、但你在現場看到的風險或缺失，請加在這裡。':'沒看到問題就不用填，直接按「完成」，會記成沒有缺失。'}</p>`}
   <button class="b y big" data-a="addx">新增缺失</button>
-  <details id="chk"${V.chk?' open':''}><summary>逐項填查核表（選填，已填 ${ansN(r)}／${L.length}）</summary>
+  <details id="chk"${V.chk?' open':''}><summary>逐項填查核表（選填，已填 ${ansN(r)}／${L.length-nk}）</summary>
     ${r.items?'':`<label>作業類別</label><div class="row" style="margin:6px 0 10px">${DEF.filter(c=>c.n!=='通用').map(c=>`<button class="chip ${r.types.includes(c.n)?'on':''}" data-a="type" data-n="${esc(c.n)}">${esc(c.n)}</button>`).join('')}</div>`}
-    <button class="b x" data-a="allok">其餘全部合格</button>${L.map((x,i)=>{const v=r.res[key(x)];return`${!i||L[i-1].c!==x.c?`<h3 style="margin-top:14px">${esc(x.c)}</h3>`:''}<div class="it"><p>${esc(x.t)}</p>${x.b?`<small>${esc(x.b)}</small>`:''}<div class="seg" style="margin-top:8px">${['ok','ng','na'].map(k=>`<button class="${v===k?k:''}" data-a="res" data-i="${i}" data-r="${k}">${RN[k]}</button>`).join('')}</div>${v==='ng'?`<div style="margin-top:10px">${defect(r.ngf[key(x)],'ngf.'+i,'不合格說明')}</div>`:''}</div>`}).join('')}</details>
+    <button class="b x" data-a="allok">其餘全部合格</button>${L.map((x,i)=>{if(x.k)return'';const v=r.res[key(x)];return`${i===nk||L[i-1].c!==x.c?`<h3 style="margin-top:14px">${esc(x.c)}</h3>`:''}<div class="it"><p>${esc(x.t)}</p>${x.b?`<small>${esc(x.b)}</small>`:''}<div class="seg" style="margin-top:8px">${['ok','ng','na'].map(k=>`<button class="${v===k?k:''}" data-a="res" data-i="${i}" data-r="${k}">${RN[k]}</button>`).join('')}</div>${v==='ng'?`<div style="margin-top:10px">${defect(r.ngf[key(x)],'ngf.'+i,'不合格說明')}</div>`:''}</div>`}).join('')}</details>
   <details><summary>日期、時間、備註</summary><div class="g2"><label>日期<input type="date" data-k="date" value="${esc(r.date)}"></label><label>時間<input type="time" data-k="time" value="${esc(r.time)}"></label><label class="w2">備註<textarea data-k="note">${esc(r.note)}</textarea></label></div></details>
   <button class="b r" data-a="del" style="justify-self:start">刪除這筆回報</button>`;
   $('f').hidden=false;$('f').innerHTML='<button class="b p" data-a="done">完成</button>'}
-function send(){const to=LS.get('to');
+function send(){const to=out?.to||LS.get('to');
   $('m').innerHTML=!out?`<div class="msg"><h2>正在產生 Excel…</h2><p class="mut">照片較多時需要幾秒，請不要離開這個畫面。</p></div>`:out.err?`<div class="msg"><h2>產生失敗</h2><p>${esc(out.err)}</p></div>`:`<div class="msg ok"><h2>Excel 做好了</h2><p style="overflow-wrap:anywhere">${esc(out.file.name)}<br>${out.ids.length} 筆回報，${out.file.size>1048576?(out.file.size/1048576).toFixed(1)+' MB':Math.ceil(out.file.size/1024)+' KB'}</p></div>${out.file.size>18*1048576?'<p style="color:var(--red)">檔案較大，有些信箱寄不出去。可以改用 AirDrop，或先刪掉部分照片。</p>':''}
   <button class="b y big" data-a="share">分享寄出</button><div class="msg"><ol><li>按「分享寄出」，選「郵件」。</li><li>收件人填${to?`：<b style="overflow-wrap:anywhere">${esc(to)}</b>`:'主管的信箱'}。</li><li>寄出後回來按「已寄出」。</li></ol>${to?'<button class="b x" data-a="cpto" style="justify-self:start">複製信箱</button>':''}</div><button class="b" data-a="save">改成存到手機</button>`;
   $('f').hidden=!(out&&!out.err);$('f').innerHTML='<button class="b p" data-a="sent">已寄出</button>'}
@@ -153,7 +204,7 @@ async function build(R){const X=lib(),wb=new X.Workbook,by=LS.get('me').trim(),Y
   const used=new Set(['開始']);R.forEach((r,ri)=>{let nm=((ri+1)+' '+(r.name||r.area||'一般巡檢')).replace(/[\\/?*\[\]:']/g,' ').slice(0,28);while(used.has(nm))nm+='_';used.add(nm);
     const l=s0.getCell('A'+(6+ri));s0.mergeCells(`A${6+ri}:B${6+ri}`);l.value={text:nm+'（'+(ngN(r)?'缺失 '+ngN(r):'沒有缺失')+'）',hyperlink:`#'${nm}'!A1`};l.font={underline:true,color:{argb:'FF0A4FA3'}};
     const ws=wb.addWorksheet(nm);ws.columns=[{width:34},{width:10},{width:36},{width:7},{width:12},{width:26},{width:18},{width:4,hidden:true},{width:8},{width:26},{width:26},{width:26}];
-    const chk=items(r).filter(x=>r.res[key(x)]);ws.getCell('A1').value=r.name||'一般巡檢';ws.getCell('A1').font={bold:true,size:16};ws.getCell('H1').value=JSON.stringify({gaxj:1,f:r.id,n:0,w:r.w||'',no:r.no||'',nm:r.name,ty:r.types,ca:uniq(chk.map(x=>x.c)).filter(c=>c!=='通用')});
+    const chk=items(r).filter(x=>r.res[key(x)]);ws.getCell('A1').value=r.name||'一般巡檢';ws.getCell('A1').font={bold:true,size:16};ws.getCell('H1').value=JSON.stringify({gaxj:1,f:r.id,n:0,w:r.w||'',no:r.no||'',nm:r.name,ty:r.types,ca:uniq(chk.map(x=>x.c)).filter(c=>c!=='通用'&&!c.startsWith(RKC))});
     [['巡檢日期',r.date.replace(/-/g,'/')],['巡檢時間',r.time],['區域',r.area],['承攬商',r.vendor],['巡檢備註',r.note],['整體結果',!chk.length&&!r.extra.length?'合格':'見下表']].forEach(([a,b],i)=>{ws.getCell('A'+(i+2)).value=a;ws.getCell('A'+(i+2)).font={bold:true};ws.getCell('B'+(i+2)).value=b;ws.getCell('B'+(i+2)).alignment={vertical:'top'}});
     ['查核項目','結果','現場狀況','風險','負責人','照片','依據','','停工'].forEach((h,i)=>{const c=ws.getRow(9).getCell(i+1);c.value=h;if(h){c.font={bold:true};c.fill=Y;c.border=BX}});
     let q=10;const line=(t,res,f,b,k)=>{const w=ws.getRow(q);[t,res,f?.desc||'',f?.sev||'',f?.owner||'','',b,k,f?.stop?'是':''].forEach((v,i)=>{const c=w.getCell(i+1);c.value=v;c.alignment=Wr;if(i!==7)c.border=BX});
@@ -162,47 +213,59 @@ async function build(R){const X=lib(),wb=new X.Workbook,by=LS.get('me').trim(),Y
     chk.forEach(x=>{const v=r.res[key(x)],f=v==='ng'?r.ngf[key(x)]:null;line(x.t,RN[v],f,x.b,key(x))})});
   return new Blob([await wb.xlsx.writeBuffer()],{type:XT})}
 const dim={};const size=d=>new Promise(r=>{if(dim[d])return r();const i=new Image;i.onload=()=>{dim[d]=[i.naturalWidth,i.naturalHeight];r()};i.onerror=()=>r();i.src=d});
-async function make(){out=null;V={p:'send'};draw();await new Promise(r=>setTimeout(r,60));const R=recs.filter(r=>!r.sent).sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time));
-  try{for(const r of R)for(const f of[...r.extra,...Object.values(r.ngf)])for(const p of f.photos)await size(p);const b=await build(R),n=`工安巡檢回報_${ymd()}_${LS.get('me').replace(/[^\p{L}\d_-]/gu,'')}.xlsx`;out={file:new File([b],n,{type:XT}),ids:R.map(r=>r.id)}}catch(e){console.warn(e);out={err:'請回清單再試一次。若照片很多，可以分兩次寄。'}}if(V.p==='send')draw()}
+async function make(){out=null;V={p:'send'};draw();await new Promise(r=>setTimeout(r,60));const R=recs.filter(r=>!r.sent&&r.done!==false).sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time));
+  try{for(const r of R)for(const f of[...r.extra,...Object.values(r.ngf)])for(const p of f.photos)await size(p);const b=await build(R),n=`工安巡檢回報_${ymd()}_${LS.get('me').replace(/[^\p{L}\d_-]/gu,'')}.xlsx`;out={file:new File([b],n,{type:XT}),ids:R.map(r=>r.id),to:uniq(R.map(r=>r.to)).join('、')||LS.get('to')}}catch(e){console.warn(e);out={err:'請回清單再試一次。若照片很多，可以分兩次寄。'}}if(V.p==='send')draw()}
+
+/* 收信：連結 # 後面帶著工項與風險，只在手機上解開，不會傳到網站 */
+const unb=s=>Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0)),S1=(x,n)=>String(x??'').slice(0,n);
+async function addWorks(L){const lim=ymd(new Date(Date.now()-3*864e5)),o=(works?.list||[]).filter(w=>w.d>=lim&&!L.some(n=>n.w===w.w&&n.d===w.d));works={list:[...o,...L].slice(-200)};
+  for(const w of L){const r=recs.find(r=>r.w===w.w&&r.date===w.d);if(r&&r.done===false){r.risks=w.risks;await tx('recs',s=>s.put(r))}}await tx('meta',s=>s.put(works,'works'))}
+async function take(h){const m=/#t=([01])([\w-]+)/.exec(h);if(!m)return 0;let b=unb(m[2]);if(m[1]==='1'){if(!window.DecompressionStream)throw new Error('old');b=new Uint8Array(await new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).arrayBuffer())}
+  const o=JSON.parse(new TextDecoder().decode(b));if(o.v!==1||!Array.isArray(o.w)||!okd(o.d))throw new Error('bad');const to=/^[^\s@<>"',;]+@[^\s@<>"',;]+$/.test(o.m||'')?o.m.slice(0,120):'';
+  const L=o.w.slice(0,100).map(w=>({w:S1(w.i,60),d:o.d,to,no:S1(w.o,40),nm:S1(w.n,120),area:S1(w.a,80),vendor:S1(w.v,80),ty:(w.t||[]).slice(0,20).map(x=>S1(x,20)),desc:S1(w.e,200),iso:(w.s||[]).slice(0,12).map(x=>S1(x,20)),items:null,risks:(w.r||[]).slice(0,60).map(k=>{if(Array.isArray(k)){const l=LIB.get(k[0]);return l&&{h:l.h,t:l.t,l:l.lv,y:S1(k[1],80),c:l.c,s:l.stop}}return{h:S1(k.h,20),t:S1(k.t,80),l:LV.includes(k.l)?k.l:'中',y:S1(k.y,80),c:(k.c||[]).slice(0,20).map(c=>({t:S1(c[0],160),b:S1(c[1],60)})),s:S1(k.s,160)}}).filter(Boolean)}));
+  if(o.n&&!LS.get('me'))LS.set('me',S1(o.n,40));if(to)LS.set('to',to);await addWorks(L);return L.length}
+async function fromHash(){if(!location.hash.startsWith('#t='))return;try{const n=await take(location.hash);if(n){V={p:'home'};cur=null;draw();toast(`收到 ${n} 個工項`)}if(!noSW)history.replaceState(null,'',location.pathname)}catch(e){console.warn(e);toast(e.message==='old'?'這支手機的系統太舊，請更新 iOS 後再開':'連結不完整，請回信裡重新點一次，或請主管重寄')}}
+addEventListener('hashchange',fromHash);
 
 /* 載入主管的離線巡檢表 */
 async function loadWorks(f){try{const X=lib(),wb=new X.Workbook;await wb.xlsx.load(await f.arrayBuffer());const v=c=>{const x=c.value;return x==null?'':typeof x==='object'?String(x.text??x.result??''):String(x)},list=[];let date='';
-    wb.eachSheet(ws=>{let m;try{m=JSON.parse(v(ws.getCell('H1')))}catch{return}if(!m?.gaxj)return;date||=v(ws.getCell('B2')).replace(/\//g,'-');if(!m.w)return;const it=[];for(let q=10;q<=Math.min(ws.rowCount,400);q++){const k=v(ws.getRow(q).getCell(8)),i=k.indexOf('|');if(i>0)it.push({c:k.slice(0,i),t:k.slice(i+1),b:v(ws.getRow(q).getCell(7))})}list.push({w:m.w,no:m.no||'',nm:m.nm||'',ty:m.ty||[],area:v(ws.getCell('B4')),vendor:v(ws.getCell('B5')),items:it})});
-    if(!list.length)return toast('這個檔案裡沒有工項，請確認是「離線巡檢表」');works={date,list};await tx('meta',s=>s.put(works,'works'));draw();toast(`已載入 ${list.length} 個工項`)}catch(e){console.warn(e);toast('讀不了這個檔案，請確認是主管寄來的 .xlsx')}}
+    wb.eachSheet(ws=>{let m;try{m=JSON.parse(v(ws.getCell('H1')))}catch{return}if(!m?.gaxj)return;date||=v(ws.getCell('B2')).replace(/\//g,'-');if(!m.w)return;const it=[];for(let q=10;q<=Math.min(ws.rowCount,400);q++){const k=v(ws.getRow(q).getCell(8)),i=k.indexOf('|');if(i>0)it.push({c:k.slice(0,i),t:k.slice(i+1),b:v(ws.getRow(q).getCell(7))})}const rs=it.filter(x=>x.c.startsWith(RKC)).map(x=>{const l=[...LIB.values()].find(k=>k.t===x.t);return l?{h:l.h,t:l.t,l:l.lv,y:'',c:l.c,s:l.stop}:{h:x.c.slice(RKC.length),t:x.t,l:'中',y:'',c:[],s:''}});list.push({w:m.w,d:date,no:m.no||'',nm:m.nm||'',ty:m.ty||[],area:v(ws.getCell('B4')),vendor:v(ws.getCell('B5')),risks:rs,items:it.filter(x=>!x.c.startsWith(RKC))})});
+    if(!list.length)return toast('這個檔案裡沒有工項，請確認是「離線巡檢表」');await addWorks(list);draw();toast(`已載入 ${list.length} 個工項`)}catch(e){console.warn(e);toast('讀不了這個檔案，請確認是主管寄來的 .xlsx')}}
 async function shrink(f){const u=URL.createObjectURL(f),i=new Image;i.src=u;try{await i.decode();const k=Math.min(1,1280/Math.max(i.naturalWidth,i.naturalHeight)),c=document.createElement('canvas');c.width=Math.round(i.naturalWidth*k);c.height=Math.round(i.naturalHeight*k);c.getContext('2d').drawImage(i,0,0,c.width,c.height);const d=c.toDataURL('image/jpeg',.72);dim[d]=[c.width,c.height];return d}finally{URL.revokeObjectURL(u)}}
 
 /* 事件 */
 const slot=p=>{const[a,i]=p.split('.');return a==='extra'?cur.extra[+i]:cur.ngf[key(items(cur)[+i])]};
 const re=()=>{V.y=scrollY;V.chk=$('chk')?.open;draw();later()};
 const A={
- home:async()=>{if(V.p==='edit'){clearTimeout(kt);await keep()}V={p:'home'};draw()},hidetip:()=>{LS.set('hidetip','1');draw()},
- new:()=>{if(!LS.get('me').trim()){$('me').focus();return toast('先填你的姓名')}$('toast').hidden=true;const l=recs[0]&&recs[0].date===ymd()?recs[0]:null;cur={id:uid(),date:ymd(),time:hm(),w:'',no:'',name:'',area:l?.area||'',vendor:l?.vendor||'',types:[],items:null,res:{},ngf:{},extra:[],note:'',sent:0,at:Date.now()};recs.unshift(cur);V={p:'edit'};draw();keep()},
- edit:d=>{cur=recs.find(r=>r.id===d.id);V={p:'edit',chk:!!Object.keys(cur.res).length};draw()},
+ home:async()=>{if(V.p==='edit')await settle();V={p:'home'};draw()},hidetip:()=>{LS.set('hidetip','1');draw()},
+ new:()=>{if(!LS.get('me').trim()){$('me').focus();return toast('先填你的姓名')}$('toast').hidden=true;const l=recs[0]&&recs[0].date===ymd()?recs[0]:null;cur={id:uid(),date:ymd(),time:hm(),w:'',no:'',name:'',area:l?.area||'',vendor:l?.vendor||'',types:[],items:null,risks:[],done:false,res:{},ngf:{},extra:[],note:'',sent:0,at:Date.now()};recs.unshift(cur);V={p:'edit'};draw();keep()},
+ wopen:async d=>{$('toast').hidden=true;const w=works.list.find(x=>x.w===d.w&&x.d===d.d);if(!LS.get('me').trim()){$('me').focus();return toast('先填你的姓名')}let r=recOf(w);if(!r){r={id:uid(),date:w.d,time:'',w:w.w,no:w.no,name:w.nm,area:w.area,vendor:w.vendor,types:w.ty,iso:w.iso||[],desc:w.desc||'',to:w.to||'',items:w.items||null,risks:w.risks||[],done:false,res:{},ngf:{},extra:[],note:'',sent:0,at:Date.now()};recs.unshift(r)}cur=r;V={p:'edit'};draw();keep()},cplink:async()=>{try{await navigator.clipboard.writeText(location.href);toast('已複製，請貼到 Safari')}catch{toast('請用畫面上的 Safari 圖示開啟')}},
+ edit:d=>{cur=recs.find(r=>r.id===d.id);V={p:'edit',chk:ansN(cur)>0};draw()},
  addx:()=>{cur.extra.push(form());re();const c=document.querySelectorAll('.card.ng');c[cur.extra.length-1]?.scrollIntoView({block:'start'})},
  rmx:d=>{const[x]=cur.extra.splice(+d.i,1),c=cur;re();toast('已移除缺失',()=>{c.extra.splice(+d.i,0,x);re()})},
  rmp:d=>{slot(d.p).photos.splice(+d.i,1);re()},sev:d=>{slot(d.p).sev=d.l;re()},
  type:d=>{cur.types=cur.types.includes(d.n)?cur.types.filter(x=>x!==d.n):[...cur.types,d.n];re()},
- res:d=>{const k=key(items(cur)[+d.i]);if(cur.res[k]===d.r)delete cur.res[k];else cur.res[k]=d.r;if(d.r==='ng')cur.ngf[k]||=form();re()},
- allok:()=>{items(cur).forEach(x=>cur.res[key(x)]||='ok');re()},
- done:()=>{if(!cur.name.trim()&&!cur.area.trim())return toast('請填工項或區域');if(cur.extra.some(f=>!f.desc.trim()&&!f.photos.length))return toast('有一項缺失還沒寫說明，也沒有照片');if(!okd(cur.date))cur.date=ymd();if(!cur.time)cur.time=hm();A.home();toast('已存在這支手機，記得寄出')},
+ res:d=>{const k=key(items(cur)[+d.i]);if(cur.res[k]===d.r)delete cur.res[k];else cur.res[k]=d.r;if(d.r==='ng')cur.ngf[k]||={...form(),sev:risks(cur).find(x=>key(x)===k)?.k.l||'中'};re()},
+ allok:()=>{items(cur).forEach(x=>{if(!x.k)cur.res[key(x)]||='ok'});re()},
+ done:()=>{if(!cur.name.trim()&&!cur.area.trim())return toast('請填工項或區域');if(cur.extra.some(f=>!f.desc.trim()&&!f.photos.length))return toast('有一項缺失還沒寫說明，也沒有照片');if(risks(cur).some(x=>cur.res[key(x)]==='ng'&&!cur.ngf[key(x)]?.desc.trim()&&!cur.ngf[key(x)]?.photos.length))return toast('未控制的風險請寫狀況或拍照');const lf=leftN(cur);if(lf){const i=risks(cur).findIndex(x=>!cur.res[key(x)]);$('k-'+i)?.scrollIntoView({block:'center',behavior:'smooth'});return toast(`還有 ${lf} 項風險沒核對。先離開請按「回清單」，已填的會保留`)}cur.done=true;dt=true;if(!okd(cur.date))cur.date=ymd();if(!cur.time)cur.time=hm();A.home();toast('已存在這支手機，記得寄出')},
  del:async()=>{const r=cur,i=recs.indexOf(r);recs.splice(i,1);clearTimeout(kt);await tx('recs',s=>s.delete(r.id));V={p:'home'};draw();toast('已刪除回報',async()=>{recs.splice(i,0,r);await tx('recs',s=>s.put(r));draw()})},
  purge:async()=>{const o=recs.filter(r=>r.sent);recs=recs.filter(r=>!r.sent);await tx('recs',s=>o.forEach(r=>s.delete(r.id)));draw();toast(`已刪除 ${o.length} 筆`,async()=>{recs.push(...o);await tx('recs',s=>o.forEach(r=>s.put(r)));draw()})},
- wclear:async()=>{works=null;await tx('meta',s=>s.delete('works'));draw()},
+ wclear:async()=>{const o=works;works=null;await tx('meta',s=>s.delete('works'));draw();toast('已清除收到的工項',async()=>{works=o;await tx('meta',s=>s.put(o,'works'));draw()})},
  send:()=>{if(!LS.get('me').trim()){$('me').focus();return toast('先填你的姓名')}make()},
  share:async()=>{const f=out.file;if(!navigator.canShare?.({files:[f]}))return A.save();try{await navigator.share({files:[f],title:f.name})}catch(e){if(e.name!=='AbortError'){console.warn(e);toast('分享沒有成功，改用「存到手機」再從郵件附加檔案')}}},
  save:()=>{const a=document.createElement('a'),u=URL.createObjectURL(out.file);a.href=u;a.download=out.file.name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),60000);toast('已存到下載項目，從郵件附加這個檔案')},
- cpto:async()=>{try{await navigator.clipboard.writeText(LS.get('to'));toast('已複製信箱')}catch{toast('請手動複製信箱')}},
+ cpto:async()=>{try{await navigator.clipboard.writeText(out.to);toast('已複製信箱')}catch{toast('請手動複製信箱')}},
  sent:async()=>{const t=Date.now(),L=recs.filter(r=>out.ids.includes(r.id));L.forEach(r=>r.sent=t);await tx('recs',s=>L.forEach(r=>s.put(r)));out=null;V={p:'home'};draw();toast(`${L.length} 筆標記為已寄出`,async()=>{L.forEach(r=>r.sent=0);await tx('recs',s=>L.forEach(r=>s.put(r)));draw()})},
  undo:()=>{const u=undo;undo=null;$('toast').hidden=true;u?.()}
 };
 document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(b&&!b.disabled)A[b.dataset.a]?.(b.dataset)});
 document.addEventListener('input',e=>{const t=e.target;if(t.id==='me')LS.set('me',t.value);else if(t.id==='to')LS.set('to',t.value.trim());else if(t.dataset.k&&cur){const a=t.dataset.k.split('.'),v=t.type==='checkbox'?t.checked:t.value;if(a.length===1)cur[a[0]]=v;else slot(a[0]+'.'+a[1])[a[2]]=v;later()}});
 document.addEventListener('change',async e=>{const t=e.target;if(t.id==='wf'&&t.files[0])loadWorks(t.files[0]);
-  else if(t.id==='wsel'){const w=works.list[t.value];if(w)Object.assign(cur,{w:w.w,no:w.no,name:w.nm,area:w.area,vendor:w.vendor,types:w.ty,items:w.items});else Object.assign(cur,{w:'',no:'',items:null});re()}
+  else if(t.id==='paste'&&t.value.trim()){try{const n=await take(t.value.slice(Math.max(0,t.value.indexOf('#'))));draw();toast(n?`收到 ${n} 個工項`:'這不是信裡的連結')}catch(x){toast('連結不完整，請整段複製')}}
   else if(t.dataset.up){const s=slot(t.dataset.up),L=[...t.files];if(!L.length)return;t.parentElement.firstChild.textContent='處理中…';for(const f of L)try{s.photos.push(await shrink(f))}catch{toast('這張照片讀不了')}re()}});
-addEventListener('online',net);addEventListener('offline',net);addEventListener('pagehide',()=>{if(cur&&V.p==='edit'){clearTimeout(kt);keep()}});document.addEventListener('visibilitychange',()=>{if(document.hidden&&cur&&V.p==='edit'){clearTimeout(kt);keep()}});
-(async()=>{try{await openDb();recs=(await rq(idb.transaction('recs').objectStore('recs').getAll())).sort((a,b)=>(b.date+b.time).localeCompare(a.date+a.time));works=await rq(idb.transaction('meta').objectStore('meta').get('works'))||null}catch(e){console.warn(e);dead=true}draw();navigator.storage?.persist?.().catch(()=>{});
-  if('serviceWorker'in navigator)try{await navigator.serviceWorker.register('sw.js');await navigator.serviceWorker.ready;offline=true;net()}catch(e){console.warn(e);$('net').textContent='這裡不能離線使用，請改用 https 網址'}else $('net').textContent='這個瀏覽器不支援離線'})();
+addEventListener('online',net);addEventListener('offline',net);addEventListener('pagehide',()=>{if(cur&&V.p==='edit')settle()});document.addEventListener('visibilitychange',()=>{if(document.hidden&&cur&&V.p==='edit')settle()});
+(async()=>{try{await openDb();recs=(await rq(idb.transaction('recs').objectStore('recs').getAll())).sort((a,b)=>(b.date+b.time).localeCompare(a.date+a.time));works=await rq(idb.transaction('meta').objectStore('meta').get('works'))||null}catch(e){console.warn(e);dead=true}if(works&&!works.list?.every(w=>w.d))works=null;draw();await fromHash();navigator.storage?.persist?.().catch(()=>{});
+  if('serviceWorker'in navigator)try{await navigator.serviceWorker.register('sw.js');await navigator.serviceWorker.ready;offline=true;net();if(V.p==='home'&&!document.activeElement?.matches('input'))draw()}catch(e){console.warn(e);$('net').textContent='這裡不能離線使用'}else net()})();
 }
 </script>
 </body>
